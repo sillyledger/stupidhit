@@ -6414,5 +6414,1637 @@
       "stupid": 12295,
       "genius": 11955
     }
+  },
+  {
+    "id": "super-soaker",
+    "category": "Toys",
+    "year": "1990",
+    "title": "Super Soaker",
+    "metric": "$1B+",
+    "metricSub": "in lifetime sales",
+    "emoji": "🔫",
+    "score": "8.2",
+    "hook": "A NASA engineer testing a new cooling system shot a jet of water across his bathroom and decided it should be a toy.",
+    "spark": "Lonnie Johnson's leaky experiment became one of the best-selling water guns ever made.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "play-doh",
+    "category": "Toys",
+    "year": "1956",
+    "title": "Play-Doh",
+    "metric": "3B+",
+    "metricSub": "cans sold",
+    "emoji": "🟡",
+    "score": "8.4",
+    "hook": "A wallpaper cleaner was about to become useless, until someone noticed schoolchildren liked molding it.",
+    "spark": "The cleaner that nobody needed anymore was reborn as a toy with a smell people can name blindfolded.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "whoopee-cushion",
+    "category": "Toys",
+    "year": "1930s",
+    "title": "Whoopee Cushion",
+    "metric": "90+",
+    "metricSub": "years on shop shelves",
+    "emoji": "💨",
+    "score": "8.9",
+    "hook": "A rubber company made a bag that fakes a fart. One big novelty maker turned it down as too vulgar.",
+    "spark": "The joke outlived almost every serious product of its decade.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "uncle-miltons-ant-farm",
+    "category": "Toys",
+    "year": "1956",
+    "title": "Uncle Milton's Ant Farm",
+    "metric": "20M+",
+    "metricSub": "sold",
+    "emoji": "🐜",
+    "score": "8.1",
+    "hook": "Sell kids a thin plastic window full of dirt, then mail them the ants separately.",
+    "spark": "Watching insects work turned out to be better than television for a surprising number of children.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "super-ball",
+    "category": "Toys",
+    "year": "1965",
+    "title": "Super Ball",
+    "metric": "20M+",
+    "metricSub": "sold in the 1960s",
+    "emoji": "🔴",
+    "score": "7.8",
+    "hook": "A chemist compressed synthetic rubber into a ball that bounced so hard it kept breaking things.",
+    "spark": "It became a craze, and is often credited with inspiring the name Super Bowl.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "pez-dispensers",
+    "category": "Toys",
+    "year": "1950s",
+    "title": "Pez Dispensers",
+    "metric": "1,500+",
+    "metricSub": "character heads made",
+    "emoji": "🍬",
+    "score": "7.6",
+    "hook": "An Austrian peppermint for adults trying to quit smoking got a cartoon head and was sold to children.",
+    "spark": "Collectors now trade rare dispensers for thousands of dollars.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "mad-libs",
+    "category": "Toys",
+    "year": "1958",
+    "title": "Mad Libs",
+    "metric": "110M+",
+    "metricSub": "books sold",
+    "emoji": "📝",
+    "score": "7.9",
+    "hook": "A book of stories with the important words missing, so you shout random nouns to fill them in.",
+    "spark": "Its creators named it after overhearing an argument between an actor and an agent.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "trivial-pursuit",
+    "category": "Toys",
+    "year": "1981",
+    "title": "Trivial Pursuit",
+    "metric": "100M+",
+    "metricSub": "games sold",
+    "emoji": "🥧",
+    "score": "6.8",
+    "hook": "Two Canadian journalists argued over Scrabble, then invented a game about knowing useless things.",
+    "spark": "Early production cost more per game than stores paid for it.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "silly-string",
+    "category": "Toys",
+    "year": "1972",
+    "title": "Silly String",
+    "metric": "50+",
+    "metricSub": "years of party cleanups",
+    "emoji": "🎉",
+    "score": "8.5",
+    "hook": "It started as an attempt to make a spray-on cast for broken limbs. It was far better at making a mess.",
+    "spark": "One inventor test-sprayed it around a Wham-O meeting room and was thrown out before being invited back.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "l-o-l-surprise",
+    "category": "Toys",
+    "year": "2016",
+    "title": "L.O.L. Surprise!",
+    "metric": "800M+",
+    "metricSub": "dolls sold",
+    "emoji": "🎁",
+    "score": "8.6",
+    "hook": "A ball you unwrap layer by layer to find out which tiny doll you just paid for.",
+    "spark": "Unboxing videos did the advertising for free.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "labubu",
+    "category": "Toys",
+    "year": "2019",
+    "title": "Labubu",
+    "metric": "¥3B+",
+    "metricSub": "The Monsters line revenue in 2024",
+    "emoji": "🧸",
+    "score": "8.8",
+    "hook": "A grinning, nine-toothed furry elf that adults queue for and clip to luxury handbags.",
+    "spark": "A BLACKPINK star was seen with one and demand exploded across Asia.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "funko-pop",
+    "category": "Toys",
+    "year": "2010",
+    "title": "Funko Pop",
+    "metric": "$1B+",
+    "metricSub": "company sales in a single year",
+    "emoji": "🗿",
+    "score": "7.7",
+    "hook": "Every character in history, redrawn with the same giant square head and dead black eyes.",
+    "spark": "Collectors buy them by the shelf and often never open the box.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "pie-face",
+    "category": "Toys",
+    "year": "2015",
+    "title": "Pie Face",
+    "metric": "88M+",
+    "metricSub": "views of one family's video by mid-2015",
+    "emoji": "🥧",
+    "score": "8.7",
+    "hook": "A game whose entire point is a plastic arm slapping whipped cream into your face.",
+    "spark": "Hasbro saw the video, bought the rights and rushed it to shops.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "slap-bracelets",
+    "category": "Toys",
+    "year": "1990",
+    "title": "Slap Bracelets",
+    "metric": "$2.50",
+    "metricSub": "typical original price",
+    "emoji": "🖐️",
+    "score": "8.3",
+    "hook": "A strip of steel tape measure wrapped in fabric that you smack onto your wrist.",
+    "spark": "Schools banned them after cheap copies exposed the sharp metal inside.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "wooly-willy",
+    "category": "Toys",
+    "year": "1955",
+    "title": "Wooly Willy",
+    "metric": "75M+",
+    "metricSub": "sold",
+    "emoji": "🧲",
+    "score": "8.8",
+    "hook": "A bald face on cardboard, some iron filings and a magnet wand. That is the whole toy.",
+    "spark": "A store buyer expected six dozen to last a year, then ordered 12,000 more two days later.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "razor-scooter",
+    "category": "Toys",
+    "year": "2000",
+    "title": "Razor Scooter",
+    "metric": "5M",
+    "metricSub": "sold in about six months",
+    "emoji": "🛴",
+    "score": "6.7",
+    "hook": "A folding kick scooter, the toy of the 1900s, sold again in aluminium to grown adults.",
+    "spark": "It was named Toy of the Year in 2000.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "hacky-sack",
+    "category": "Toys",
+    "year": "1972",
+    "title": "Hacky Sack",
+    "metric": "1983",
+    "metricSub": "year Wham-O bought the brand",
+    "emoji": "⚽",
+    "score": "7.5",
+    "hook": "A small bag of pellets invented to help rehabilitate an injured knee, which you kick in a circle.",
+    "spark": "It became the unofficial sport of every school courtyard.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "lucky-break-wishbone",
+    "category": "Startups",
+    "year": "2004",
+    "title": "Lucky Break Wishbone",
+    "metric": "1M+",
+    "metricSub": "plastic wishbones sold by 2008, per the company",
+    "emoji": "🦃",
+    "score": "9.0",
+    "hook": "Plastic wishbones, because a turkey only has one and more than one person wants a wish.",
+    "spark": "Vegetarians and large families turned out to be a market.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "billy-bob-teeth",
+    "category": "Startups",
+    "year": "1993",
+    "title": "Billy-Bob Teeth",
+    "metric": "15M+",
+    "metricSub": "sets of fake teeth sold by 2015",
+    "emoji": "🦷",
+    "score": "9.2",
+    "hook": "Fake rotten teeth, made by a dental-minded college student who wanted to look terrible at a football game.",
+    "spark": "Austin Powers-style bad teeth turned a college stall into a gag-gift company.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "antenna-balls",
+    "category": "Startups",
+    "year": "1998",
+    "title": "Antenna Balls",
+    "metric": "32M+",
+    "metricSub": "Jack in the Box balls sold or given away",
+    "emoji": "🎾",
+    "score": "9.1",
+    "hook": "Foam balls you stick on your car antenna. They do nothing except help you find the car.",
+    "spark": "A 1995 ad campaign with a ball-headed mascot revived a fad that had faded.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "santamail",
+    "category": "Startups",
+    "year": "2002",
+    "title": "SantaMail",
+    "metric": "North Pole",
+    "metricSub": "postmark on every letter",
+    "emoji": "🎅",
+    "score": "7.8",
+    "hook": "Charge parents for a letter from Santa, postmarked from North Pole, Alaska.",
+    "spark": "A tiny seasonal business built entirely on one postmark.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "doggles",
+    "category": "Startups",
+    "year": "2004",
+    "title": "Doggles",
+    "metric": "$3M+",
+    "metricSub": "in yearly sales, as reported",
+    "emoji": "🕶️",
+    "score": "8.6",
+    "hook": "Sunglasses for dogs. The dogs did not ask for them.",
+    "spark": "Military working dogs ended up wearing protective goggles too.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "jibbitz",
+    "category": "Startups",
+    "year": "2005",
+    "title": "Jibbitz",
+    "metric": "$10M",
+    "metricSub": "upfront price Crocs paid in 2006",
+    "emoji": "🌼",
+    "score": "8.4",
+    "hook": "A mother and her kids started pushing little charms into the holes of their rubber clogs.",
+    "spark": "Crocs bought the family business about a year after it began.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "ifart-mobile",
+    "category": "Startups",
+    "year": "2008",
+    "title": "iFart Mobile",
+    "metric": "$10K",
+    "metricSub": "a day at its peak, roughly",
+    "emoji": "📱",
+    "score": "9.3",
+    "hook": "An iPhone app that plays fart noises, with a timer so it can ambush people.",
+    "spark": "It hit number one in the App Store over Christmas 2008.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "i-am-rich",
+    "category": "Startups",
+    "year": "2008",
+    "title": "I Am Rich",
+    "metric": "$999.99",
+    "metricSub": "price for an app that did nothing",
+    "emoji": "💎",
+    "score": "9.5",
+    "hook": "An app that showed a red gem and a mantra, to prove you could afford the app.",
+    "spark": "Eight people bought it before Apple removed it.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "dude-wipes",
+    "category": "Startups",
+    "year": "2011",
+    "title": "DUDE Wipes",
+    "metric": "$100M+",
+    "metricSub": "in annual retail sales, as reported",
+    "emoji": "🧻",
+    "score": "7.9",
+    "hook": "Friends in a Chicago apartment started selling baby wipes in black packaging for grown men.",
+    "spark": "A Shark Tank deal with Mark Cuban helped push them into big stores.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "tipsy-elves",
+    "category": "Startups",
+    "year": "2011",
+    "title": "Tipsy Elves",
+    "metric": "$100M+",
+    "metricSub": "in lifetime sales, as reported",
+    "emoji": "🧝",
+    "score": "8.0",
+    "hook": "A lawyer and a dentist quit to sell deliberately hideous Christmas sweaters.",
+    "spark": "Shark Tank investor Robert Herjavec backed them.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "barkbox",
+    "category": "Startups",
+    "year": "2011",
+    "title": "BarkBox",
+    "metric": "2M+",
+    "metricSub": "active subscriptions at its peak",
+    "emoji": "🐶",
+    "score": "6.6",
+    "hook": "A monthly mystery box of toys and treats for an animal that cannot read the theme.",
+    "spark": "The company went public in 2021.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "yankee-candle",
+    "category": "Startups",
+    "year": "1969",
+    "title": "Yankee Candle",
+    "metric": "$1.75B",
+    "metricSub": "buyout price in 2013",
+    "emoji": "🕯️",
+    "score": "6.4",
+    "hook": "A teenager melted crayons to make his mother a candle because he could not afford a present.",
+    "spark": "A neighbour wanted to buy it, and an empire of scented wax followed.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "fathead",
+    "category": "Startups",
+    "year": "1993",
+    "title": "Fathead",
+    "metric": "$100+",
+    "metricSub": "for a giant wall sticker of an athlete",
+    "emoji": "🏈",
+    "score": "7.4",
+    "hook": "Life-size peel-and-stick players, so grown men could decorate like they were nine.",
+    "spark": "Quicken Loans founder Dan Gilbert bought the company.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-comfy",
+    "category": "Startups",
+    "year": "2017",
+    "title": "The Comfy",
+    "metric": "$100M+",
+    "metricSub": "in sales within a few years, as reported",
+    "emoji": "🧥",
+    "score": "8.5",
+    "hook": "A giant hooded blanket you wear. The pitch was one prototype and very little else.",
+    "spark": "Barbara Corcoran invested $50,000 on Shark Tank.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "pooprints",
+    "category": "Startups",
+    "year": "2008",
+    "title": "PooPrints",
+    "metric": "DNA",
+    "metricSub": "test used to name the guilty dog",
+    "emoji": "💩",
+    "score": "9.0",
+    "hook": "Apartment buildings swab every resident's dog so abandoned poop can be traced back by genetics.",
+    "spark": "Thousands of communities signed up to end the arguing.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "pillow-pets",
+    "category": "Startups",
+    "year": "2003",
+    "title": "Pillow Pets",
+    "metric": "$300M+",
+    "metricSub": "in sales by the early 2010s, as reported",
+    "emoji": "🐼",
+    "score": "7.6",
+    "hook": "A stuffed animal that unfolds into a pillow, started by a mother who saw her son flatten his plush.",
+    "spark": "A late-night TV ad turned it into a holiday must-have.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "headon",
+    "category": "Startups",
+    "year": "2006",
+    "title": "HeadOn",
+    "metric": "3x",
+    "metricSub": "the tagline repeated, back to back, in the ad",
+    "emoji": "🧴",
+    "score": "9.4",
+    "hook": "A wax stick for your forehead with an ad that repeated one instruction three times and explained nothing.",
+    "spark": "The ad was so annoying that people could not forget the product.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "bubble-wrap",
+    "category": "Tech",
+    "year": "1960",
+    "title": "Bubble Wrap",
+    "metric": "$3B+",
+    "metricSub": "company sales for its maker by the 2000s",
+    "emoji": "🫧",
+    "score": "8.0",
+    "hook": "Two inventors tried to make textured wallpaper by sealing shower curtains together. Nobody wanted it on walls.",
+    "spark": "It found its calling protecting IBM computers in shipping.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "pokemon-go",
+    "category": "Tech",
+    "year": "2016",
+    "title": "Pokémon Go",
+    "metric": "500M+",
+    "metricSub": "downloads in its first year",
+    "emoji": "📍",
+    "score": "7.2",
+    "hook": "Walk into traffic and strangers' gardens to catch cartoon animals that are not there.",
+    "spark": "Parks filled with adults swiping at the air.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "nokia-snake",
+    "category": "Tech",
+    "year": "1997",
+    "title": "Nokia Snake",
+    "metric": "400M",
+    "metricSub": "phones estimated to have carried it",
+    "emoji": "🐍",
+    "score": "7.0",
+    "hook": "A line that eats dots on a tiny green screen and dies when it bites itself.",
+    "spark": "For many people it was the first mobile game they ever played.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "draw-something",
+    "category": "Tech",
+    "year": "2012",
+    "title": "Draw Something",
+    "metric": "$180M",
+    "metricSub": "reported price Zynga paid for its maker",
+    "emoji": "✏️",
+    "score": "8.4",
+    "hook": "Draw badly with your finger and wait for a friend to guess. That is the app.",
+    "spark": "Zynga bought the company weeks after launch, and the craze faded fast.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "ocarina",
+    "category": "Tech",
+    "year": "2008",
+    "title": "Ocarina",
+    "metric": "10M+",
+    "metricSub": "downloads, as reported",
+    "emoji": "🎶",
+    "score": "8.7",
+    "hook": "Blow into your phone's microphone to play it like a flute, while strangers listen on a globe.",
+    "spark": "Smule turned a party trick into a music company.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "ibeer",
+    "category": "Tech",
+    "year": "2008",
+    "title": "iBeer",
+    "metric": "$2.99",
+    "metricSub": "to pretend to drink your phone",
+    "emoji": "🍺",
+    "score": "9.3",
+    "hook": "Tilt the iPhone and a fake beer drains into your mouth.",
+    "spark": "Its maker later sued a beer company over a similar app.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "koi-pond",
+    "category": "Tech",
+    "year": "2008",
+    "title": "Koi Pond",
+    "metric": "900K",
+    "metricSub": "downloads by spring 2009, estimated",
+    "emoji": "🐟",
+    "score": "8.1",
+    "hook": "An app with fish that swim away when you touch the glass, and very little else.",
+    "spark": "It was the top paid iPhone app of 2008.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "hot-or-not",
+    "category": "Tech",
+    "year": "2000",
+    "title": "Hot or Not",
+    "metric": "$20M",
+    "metricSub": "reported sale price in 2008",
+    "emoji": "🔥",
+    "score": "8.9",
+    "hook": "Upload a photo and strangers rate you from one to ten.",
+    "spark": "Its easy rating loop inspired a generation of later social apps.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "faceapp",
+    "category": "Tech",
+    "year": "2017",
+    "title": "FaceApp",
+    "metric": "100M+",
+    "metricSub": "installs on Google Play",
+    "emoji": "👴",
+    "score": "7.6",
+    "hook": "A filter that shows you what you will look like when you are old, which everyone suddenly wanted.",
+    "spark": "In 2019 the age challenge took over every feed, along with privacy worries.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "dance-dance-revolution",
+    "category": "Tech",
+    "year": "1998",
+    "title": "Dance Dance Revolution",
+    "metric": "1998",
+    "metricSub": "debut in Japanese arcades",
+    "emoji": "🕺",
+    "score": "7.3",
+    "hook": "Stomp on arrows in public, while a crowd watches you fail.",
+    "spark": "It went from arcades to living rooms and school gym classes.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "guitar-hero",
+    "category": "Tech",
+    "year": "2005",
+    "title": "Guitar Hero",
+    "metric": "$2B+",
+    "metricSub": "franchise sales in the US",
+    "emoji": "🎸",
+    "score": "6.9",
+    "hook": "Press five coloured buttons on a plastic guitar and feel like a rock star.",
+    "spark": "Guitar Hero III became one of the first single games to pass $1B in sales.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "neopets",
+    "category": "Tech",
+    "year": "1999",
+    "title": "Neopets",
+    "metric": "$160M",
+    "metricSub": "reported price Viacom paid in 2005",
+    "emoji": "🐾",
+    "score": "7.5",
+    "hook": "A website where you feed imaginary pets and play small games to earn imaginary money.",
+    "spark": "Millions of children learned basic HTML decorating their pet pages.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "farmville",
+    "category": "Tech",
+    "year": "2009",
+    "title": "FarmVille",
+    "metric": "80M+",
+    "metricSub": "monthly players at its peak",
+    "emoji": "🚜",
+    "score": "8.2",
+    "hook": "Click on crops, wait, click again, then spam your friends to send you a fence.",
+    "spark": "It made Facebook gaming a real business.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "lensa-ai-avatars",
+    "category": "Tech",
+    "year": "2022",
+    "title": "Lensa AI Avatars",
+    "metric": "20M+",
+    "metricSub": "downloads in 2022, roughly",
+    "emoji": "🖼️",
+    "score": "7.4",
+    "hook": "Pay a few dollars to see fifty paintings of yourself as a space warrior.",
+    "spark": "For a few weeks in December, profile pictures all turned into fantasy art.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "windows-solitaire",
+    "category": "Tech",
+    "year": "1990",
+    "title": "Windows Solitaire",
+    "metric": "35B",
+    "metricSub": "games played in one year, per Microsoft",
+    "emoji": "🃏",
+    "score": "6.3",
+    "hook": "A card game slipped into Windows partly to teach people how to drag and drop.",
+    "spark": "It taught the mouse, then quietly ate office hours for decades.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "2048",
+    "category": "Tech",
+    "year": "2014",
+    "title": "2048",
+    "metric": "4M+",
+    "metricSub": "visitors in its first week, roughly",
+    "emoji": "🔢",
+    "score": "7.1",
+    "hook": "A 19-year-old built a sliding number puzzle in a weekend and gave it away.",
+    "spark": "It spread so fast that the app stores filled with copies.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "game-boy-camera",
+    "category": "Tech",
+    "year": "1998",
+    "title": "Game Boy Camera",
+    "metric": "0.014MP",
+    "metricSub": "resolution, about 128 by 112 pixels",
+    "emoji": "📷",
+    "score": "7.9",
+    "hook": "A four-colour camera that plugged into a games console and printed stickers on receipt paper.",
+    "spark": "It was once listed as the world's smallest digital camera.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "david-seville-witch-doctor",
+    "category": "Music",
+    "year": "1958",
+    "title": "David Seville — Witch Doctor",
+    "metric": "#1",
+    "metricSub": "on the US chart",
+    "emoji": "🩺",
+    "score": "8.8",
+    "hook": "Speed up your own voice on tape and sing nonsense syllables to a witch doctor.",
+    "spark": "The trick led straight to Alvin and the Chipmunks.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "sheb-wooley-the-purple-people-eater",
+    "category": "Music",
+    "year": "1958",
+    "title": "Sheb Wooley — The Purple People Eater",
+    "metric": "#1",
+    "metricSub": "on the US chart",
+    "emoji": "👾",
+    "score": "9.0",
+    "hook": "A song about a one-eyed, one-horned flying creature that wants to join a rock band.",
+    "spark": "It outsold serious records that summer.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-chipmunk-song",
+    "category": "Music",
+    "year": "1958",
+    "title": "The Chipmunk Song",
+    "metric": "3",
+    "metricSub": "Grammy awards won",
+    "emoji": "🐿️",
+    "score": "8.7",
+    "hook": "Three sped-up cartoon rodents sing about wanting a hula hoop for Christmas.",
+    "spark": "It hit number one and never really left December.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-trashmen-surfin-bird",
+    "category": "Music",
+    "year": "1963",
+    "title": "The Trashmen — Surfin' Bird",
+    "metric": "#4",
+    "metricSub": "peak on the US chart",
+    "emoji": "🐦",
+    "score": "9.2",
+    "hook": "A man repeats that the bird is the word until his voice gives out.",
+    "spark": "Family Guy revived it decades later.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "tiny-tim-tiptoe-through-the-tulips",
+    "category": "Music",
+    "year": "1968",
+    "title": "Tiny Tim — Tiptoe Through the Tulips",
+    "metric": "#17",
+    "metricSub": "peak on the US chart",
+    "emoji": "🌷",
+    "score": "8.6",
+    "hook": "A tall man with long hair sings an old song in a trembling falsetto while playing ukulele.",
+    "spark": "TV appearances made him one of the strangest stars of the decade.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "ernie-rubber-duckie",
+    "category": "Music",
+    "year": "1970",
+    "title": "Ernie — Rubber Duckie",
+    "metric": "#16",
+    "metricSub": "peak on the US chart",
+    "emoji": "🦆",
+    "score": "7.8",
+    "hook": "A puppet sings a love song to a bath toy.",
+    "spark": "It became a real hit record.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "chuck-berry-my-ding-a-ling",
+    "category": "Music",
+    "year": "1972",
+    "title": "Chuck Berry — My Ding-a-Ling",
+    "metric": "#1",
+    "metricSub": "his only US chart-topper",
+    "emoji": "🔔",
+    "score": "9.0",
+    "hook": "A rock pioneer's biggest chart hit was a novelty singalong built on one cheeky joke.",
+    "spark": "None of his classics ever reached the top spot.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "carl-douglas-kung-fu-fighting",
+    "category": "Music",
+    "year": "1974",
+    "title": "Carl Douglas — Kung Fu Fighting",
+    "metric": "11M+",
+    "metricSub": "copies sold, as often cited",
+    "emoji": "🥋",
+    "score": "7.4",
+    "hook": "Recorded in about ten minutes at the end of a session as a throwaway B-side.",
+    "spark": "The label flipped it to the A-side and it went worldwide.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "joe-dolce-shaddap-you-face",
+    "category": "Music",
+    "year": "1980",
+    "title": "Joe Dolce — Shaddap You Face",
+    "metric": "#1",
+    "metricSub": "in multiple countries",
+    "emoji": "🤌",
+    "score": "8.9",
+    "hook": "A comedy accent, an accordion and a mother telling her son to be quiet.",
+    "spark": "It famously kept Ultravox's Vienna off the UK top spot.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "st-winifreds-school-choir-theres-no-one-quite-like-grandma",
+    "category": "Music",
+    "year": "1980",
+    "title": "St Winifred's School Choir — There's No One Quite Like Grandma",
+    "metric": "#1",
+    "metricSub": "UK Christmas chart, 1980",
+    "emoji": "👵",
+    "score": "9.1",
+    "hook": "A school choir sings sweetly about grandmothers.",
+    "spark": "It beat a field that included John Lennon's songs that winter.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "black-lace-agadoo",
+    "category": "Music",
+    "year": "1984",
+    "title": "Black Lace — Agadoo",
+    "metric": "#2",
+    "metricSub": "UK chart peak",
+    "emoji": "🍍",
+    "score": "9.4",
+    "hook": "Push pineapple, shake the tree, with actions everyone claims to hate.",
+    "spark": "It is often voted among the worst songs ever, and still fills dance floors.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "lieutenant-pigeon-mouldy-old-dough",
+    "category": "Music",
+    "year": "1972",
+    "title": "Lieutenant Pigeon — Mouldy Old Dough",
+    "metric": "#1",
+    "metricSub": "UK chart",
+    "emoji": "🎹",
+    "score": "9.2",
+    "hook": "A nearly instrumental stomp featuring the band leader's mother on piano.",
+    "spark": "The growled title is almost the only lyric.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "mr-blobby-mr-blobby",
+    "category": "Music",
+    "year": "1993",
+    "title": "Mr Blobby — Mr Blobby",
+    "metric": "#1",
+    "metricSub": "UK Christmas chart, 1993",
+    "emoji": "🟣",
+    "score": "9.5",
+    "hook": "A pink, yellow-spotted TV costume that can only say its own name released a single.",
+    "spark": "It took the Christmas number one.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "teletubbies-teletubbies-say-eh-oh",
+    "category": "Music",
+    "year": "1997",
+    "title": "Teletubbies — Teletubbies Say Eh-Oh!",
+    "metric": "#1",
+    "metricSub": "UK chart debut position",
+    "emoji": "📺",
+    "score": "8.8",
+    "hook": "Four creatures with screens in their stomachs made a record out of baby talk.",
+    "spark": "It sold over a million copies in Britain.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "bob-the-builder-can-we-fix-it",
+    "category": "Music",
+    "year": "2000",
+    "title": "Bob the Builder — Can We Fix It?",
+    "metric": "#1",
+    "metricSub": "UK Christmas chart, 2000",
+    "emoji": "👷",
+    "score": "8.4",
+    "hook": "A stop-motion builder released a song about fixing things.",
+    "spark": "It became the best-selling UK single of 2000.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "fast-food-rockers-fast-food-song",
+    "category": "Music",
+    "year": "2003",
+    "title": "Fast Food Rockers — Fast Food Song",
+    "metric": "#2",
+    "metricSub": "UK chart peak",
+    "emoji": "🍔",
+    "score": "9.3",
+    "hook": "A playground chant naming three fast-food chains, turned into a pop single.",
+    "spark": "Children already knew every word.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "toni-basil-mickey",
+    "category": "Music",
+    "year": "1982",
+    "title": "Toni Basil — Mickey",
+    "metric": "#1",
+    "metricSub": "on the US chart",
+    "emoji": "📣",
+    "score": "7.2",
+    "hook": "A choreographer in her late thirties dressed as a cheerleader and chanted a man's name.",
+    "spark": "A homemade-feeling video made it an MTV staple.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-blair-witch-project",
+    "category": "Pop Culture",
+    "year": "1999",
+    "title": "The Blair Witch Project",
+    "metric": "$248M",
+    "metricSub": "worldwide box office",
+    "emoji": "🌲",
+    "score": "8.3",
+    "hook": "Shaky footage of students getting lost in the woods, shot for a tiny budget.",
+    "spark": "A website treating the story as real had people wondering before opening night.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "paranormal-activity",
+    "category": "Pop Culture",
+    "year": "2009",
+    "title": "Paranormal Activity",
+    "metric": "$190M+",
+    "metricSub": "worldwide box office",
+    "emoji": "🛏️",
+    "score": "8.0",
+    "hook": "Mostly a locked-off camera watching a couple sleep, filmed in the director's own house.",
+    "spark": "It was made for around $15,000.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "sharknado",
+    "category": "Pop Culture",
+    "year": "2013",
+    "title": "Sharknado",
+    "metric": "6",
+    "metricSub": "films in the franchise",
+    "emoji": "🦈",
+    "score": "9.4",
+    "hook": "A tornado picks up sharks and drops them on Los Angeles.",
+    "spark": "Live tweeting turned a cheap TV movie into an event.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-rocky-horror-picture-show",
+    "category": "Pop Culture",
+    "year": "1975",
+    "title": "The Rocky Horror Picture Show",
+    "metric": "$100M+",
+    "metricSub": "grossed, mostly after flopping",
+    "emoji": "💋",
+    "score": "7.6",
+    "hook": "A musical that flopped, then found audiences who shout at the screen and throw rice.",
+    "spark": "It has played in cinemas for around fifty years.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "teenage-mutant-ninja-turtles",
+    "category": "Pop Culture",
+    "year": "1984",
+    "title": "Teenage Mutant Ninja Turtles",
+    "metric": "$1,200",
+    "metricSub": "roughly, to print the first comic",
+    "emoji": "🐢",
+    "score": "8.5",
+    "hook": "Two friends drew a parody about turtles trained by a rat.",
+    "spark": "The joke became one of the biggest toy franchises ever.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "garbage-pail-kids",
+    "category": "Pop Culture",
+    "year": "1985",
+    "title": "Garbage Pail Kids",
+    "metric": "1985",
+    "metricSub": "first series hits shops",
+    "emoji": "🗑️",
+    "score": "8.8",
+    "hook": "Trading cards of revolting cartoon babies, mocking the dolls parents were queuing for.",
+    "spark": "Schools banned them and the Cabbage Patch makers sued.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "baby-on-board-signs",
+    "category": "Pop Culture",
+    "year": "1984",
+    "title": "Baby on Board Signs",
+    "metric": "10M",
+    "metricSub": "estimated sold by 2014",
+    "emoji": "🚼",
+    "score": "7.9",
+    "hook": "A yellow diamond in the car window announcing that you have a baby.",
+    "spark": "Parody versions appeared almost immediately.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-smiley-face",
+    "category": "Pop Culture",
+    "year": "1963",
+    "title": "The Smiley Face",
+    "metric": "$45",
+    "metricSub": "fee the designer was paid",
+    "emoji": "🙂",
+    "score": "7.0",
+    "hook": "Harvey Ball drew a yellow circle with two dots and a curve for an insurance company's morale campaign.",
+    "spark": "Nobody trademarked it in the US, and others made fortunes.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "keep-calm-and-carry-on",
+    "category": "Pop Culture",
+    "year": "2000",
+    "title": "Keep Calm and Carry On",
+    "metric": "2000",
+    "metricSub": "year a forgotten wartime poster resurfaced",
+    "emoji": "👑",
+    "score": "7.3",
+    "hook": "A bookshop found an old unused poster in a box and put it on the wall.",
+    "spark": "Customers asked for copies, then the whole world parodied it.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "livestrong-wristbands",
+    "category": "Pop Culture",
+    "year": "2004",
+    "title": "Livestrong Wristbands",
+    "metric": "80M+",
+    "metricSub": "sold",
+    "emoji": "💛",
+    "score": "7.1",
+    "hook": "A one-dollar yellow rubber band that everyone wore at once.",
+    "spark": "Every cause soon had its own colour.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "movember",
+    "category": "Pop Culture",
+    "year": "2003",
+    "title": "Movember",
+    "metric": "$1B+",
+    "metricSub": "raised since it started",
+    "emoji": "🥸",
+    "score": "7.5",
+    "hook": "Two friends in Australia joked about bringing the moustache back.",
+    "spark": "It turned into a global men's health charity.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "talk-like-a-pirate-day",
+    "category": "Pop Culture",
+    "year": "1995",
+    "title": "Talk Like a Pirate Day",
+    "metric": "Sep 19",
+    "metricSub": "date observed every year",
+    "emoji": "🏴‍☠️",
+    "score": "9.1",
+    "hook": "Two friends shouting pirate slang during a racquetball game declared it a holiday.",
+    "spark": "A column by Dave Barry spread it worldwide.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "paul-the-octopus",
+    "category": "Pop Culture",
+    "year": "2010",
+    "title": "Paul the Octopus",
+    "metric": "8/8",
+    "metricSub": "World Cup picks correct",
+    "emoji": "🐙",
+    "score": "9.0",
+    "hook": "An octopus in a German aquarium predicted football results by choosing a box of food.",
+    "spark": "Broadcasters carried his picks live.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "moo-deng",
+    "category": "Pop Culture",
+    "year": "2024",
+    "title": "Moo Deng",
+    "metric": "2024",
+    "metricSub": "year a baby pygmy hippo took over",
+    "emoji": "🦛",
+    "score": "8.2",
+    "hook": "A damp, furious baby hippo at a Thai zoo bit her keepers and became a global star.",
+    "spark": "Zoo crowds surged and merchandise followed within weeks.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "barbenheimer",
+    "category": "Pop Culture",
+    "year": "2023",
+    "title": "Barbenheimer",
+    "metric": "$2.4B",
+    "metricSub": "combined box office, roughly",
+    "emoji": "🎀",
+    "score": "7.4",
+    "hook": "A pink doll comedy and a three-hour atom bomb drama opened on the same day.",
+    "spark": "Instead of competing, people made it a double feature.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-elf-on-the-shelf",
+    "category": "Pop Culture",
+    "year": "2005",
+    "title": "The Elf on the Shelf",
+    "metric": "2005",
+    "metricSub": "self-published after publishers passed",
+    "emoji": "🧝",
+    "score": "8.1",
+    "hook": "A stuffed spy that reports children to Santa and moves to a new spot each night.",
+    "spark": "Parents now lose sleep remembering to move it.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "taro-gomi-everyone-poops",
+    "category": "Pop Culture",
+    "year": "1977",
+    "title": "Taro Gomi — Everyone Poops",
+    "metric": "1977",
+    "metricSub": "first published in Japan",
+    "emoji": "💩",
+    "score": "8.0",
+    "hook": "A picture book whose entire argument is in the title.",
+    "spark": "It has been translated into many languages.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "twitch-plays-pokemon",
+    "category": "Internet Lore",
+    "year": "2014",
+    "title": "Twitch Plays Pokémon",
+    "metric": "1.1M+",
+    "metricSub": "people joined in",
+    "emoji": "🎮",
+    "score": "8.9",
+    "hook": "Thousands of strangers control one game character at once by typing in a chat.",
+    "spark": "Against all odds they finished it, and invented a religion about a fossil along the way.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "r-place",
+    "category": "Internet Lore",
+    "year": "2017",
+    "title": "r/place",
+    "metric": "1M+",
+    "metricSub": "people placing pixels",
+    "emoji": "🟥",
+    "score": "8.0",
+    "hook": "Reddit gave everyone a blank canvas and let each person add one pixel every few minutes.",
+    "spark": "Rival communities formed alliances to defend tiny drawings.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "one-red-paperclip",
+    "category": "Internet Lore",
+    "year": "2005",
+    "title": "One Red Paperclip",
+    "metric": "14",
+    "metricSub": "trades to get a house",
+    "emoji": "📎",
+    "score": "8.4",
+    "hook": "A man set out to trade a paperclip for something better, again and again.",
+    "spark": "A year later he owned a house in Saskatchewan.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "boaty-mcboatface",
+    "category": "Internet Lore",
+    "year": "2016",
+    "title": "Boaty McBoatface",
+    "metric": "124K+",
+    "metricSub": "votes for the winning name",
+    "emoji": "🚢",
+    "score": "9.3",
+    "hook": "Britain asked the public to name a polar research ship, and the public chose this.",
+    "spark": "The ship got a serious name, and a robot submarine got Boaty.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "the-button",
+    "category": "Internet Lore",
+    "year": "2015",
+    "title": "The Button",
+    "metric": "1M+",
+    "metricSub": "users pressed it",
+    "emoji": "🔘",
+    "score": "9.2",
+    "hook": "A button with a 60-second countdown that resets when pressed, and each account could press only once.",
+    "spark": "People formed factions based on the second they clicked.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "trojan-room-coffee-pot",
+    "category": "Internet Lore",
+    "year": "1991",
+    "title": "Trojan Room Coffee Pot",
+    "metric": "1991",
+    "metricSub": "camera switched on at Cambridge",
+    "emoji": "☕",
+    "score": "8.7",
+    "hook": "Computer scientists pointed a camera at a coffee pot so they would not walk over to find it empty.",
+    "spark": "It became one of the first famous webcams.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "subservient-chicken",
+    "category": "Internet Lore",
+    "year": "2004",
+    "title": "Subservient Chicken",
+    "metric": "400M+",
+    "metricSub": "hits, as reported",
+    "emoji": "🐔",
+    "score": "9.1",
+    "hook": "A man in a chicken suit does whatever you type, to sell a sandwich.",
+    "spark": "People spent ages trying to find commands he would refuse.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "mister-splashy-pants",
+    "category": "Internet Lore",
+    "year": "2007",
+    "title": "Mister Splashy Pants",
+    "metric": "78%",
+    "metricSub": "of the final vote, roughly",
+    "emoji": "🐋",
+    "score": "9.0",
+    "hook": "Greenpeace asked the internet to name a whale and was not ready for the answer.",
+    "spark": "The joke drew so much attention that the campaign benefited.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "three-wolf-moon-shirt",
+    "category": "Internet Lore",
+    "year": "2008",
+    "title": "Three Wolf Moon Shirt",
+    "metric": "2,300%",
+    "metricSub": "jump in sales after the joke reviews",
+    "emoji": "🐺",
+    "score": "8.6",
+    "hook": "A shirt with three howling wolves, praised in reviews as granting magical powers.",
+    "spark": "At one point it was selling around 100 shirts an hour.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "dumb-ways-to-die",
+    "category": "Internet Lore",
+    "year": "2012",
+    "title": "Dumb Ways to Die",
+    "metric": "100M+",
+    "metricSub": "YouTube views",
+    "emoji": "💀",
+    "score": "7.7",
+    "hook": "A train safety message sung by cute blobs who keep meeting silly ends.",
+    "spark": "A public service ad became a hit song and a game.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "world-record-egg",
+    "category": "Internet Lore",
+    "year": "2019",
+    "title": "World Record Egg",
+    "metric": "50M+",
+    "metricSub": "likes on Instagram",
+    "emoji": "🥚",
+    "score": "9.4",
+    "hook": "A plain photo of a brown egg asked to beat a celebrity's like record.",
+    "spark": "It did, within days.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "nuggs-for-carter",
+    "category": "Internet Lore",
+    "year": "2017",
+    "title": "Nuggs for Carter",
+    "metric": "3M+",
+    "metricSub": "retweets",
+    "emoji": "🍗",
+    "score": "8.8",
+    "hook": "A teenager asked Wendy's how many retweets he needed for a year of free chicken nuggets.",
+    "spark": "He missed the target of 18 million, broke the record and got the nuggets anyway.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "nathan-apodaca-dreams-skateboard",
+    "category": "Internet Lore",
+    "year": "2020",
+    "title": "Nathan Apodaca — Dreams Skateboard",
+    "metric": "10M+",
+    "metricSub": "views within days",
+    "emoji": "🛹",
+    "score": "8.3",
+    "hook": "A man skateboards to work, sips cranberry juice and mouths along to Fleetwood Mac.",
+    "spark": "The 1977 song climbed back up the charts.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "pizza-rat",
+    "category": "Internet Lore",
+    "year": "2015",
+    "title": "Pizza Rat",
+    "metric": "10M+",
+    "metricSub": "views, roughly",
+    "emoji": "🐀",
+    "score": "8.9",
+    "hook": "A New York rat drags a whole slice of pizza down the subway stairs.",
+    "spark": "A few seconds of video became a city mascot.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "april-the-giraffe",
+    "category": "Internet Lore",
+    "year": "2017",
+    "title": "April the Giraffe",
+    "metric": "1.2M+",
+    "metricSub": "people watching the birth live",
+    "emoji": "🦒",
+    "score": "7.8",
+    "hook": "A zoo streamed a pregnant giraffe standing around for weeks.",
+    "spark": "People could not stop checking on her.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "zombo-com",
+    "category": "Internet Lore",
+    "year": "1999",
+    "title": "Zombo.com",
+    "metric": "1999",
+    "metricSub": "online saying you can do anything",
+    "emoji": "🌀",
+    "score": "9.2",
+    "hook": "A site that is one endless loading intro promising that anything is possible, and then nothing happens.",
+    "spark": "Its pointlessness made it a rite of passage.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
+  },
+  {
+    "id": "jelles-marble-runs",
+    "category": "Internet Lore",
+    "year": "2006",
+    "title": "Jelle's Marble Runs",
+    "metric": "1M+",
+    "metricSub": "YouTube subscribers",
+    "emoji": "🔮",
+    "score": "8.5",
+    "hook": "Marbles race down tracks with sports commentary, team names and league tables.",
+    "spark": "When live sport stopped in 2020, people picked favourite marbles.",
+    "votes": {
+      "stupid": 0,
+      "genius": 0
+    }
   }
 ]
